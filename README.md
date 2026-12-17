@@ -66,8 +66,4 @@ Run the corresponding Python scripts:
 - Convex quadratic programming for variance-adjusted
   expected-profit maximization.
 
-## Thesis
 
-Yang, X. (2026). A numerical approach to insurance
-menu design under adverse selection.
-MSc Thesis, University of Calgary.
